@@ -1,0 +1,14 @@
+{
+  "entities": {
+    "custom_images": {
+      "title": "Custom Defect Images",
+      "description": "Stores uploaded custom defect photos accessible across all devices",
+      "properties": {
+        "defectCode": { "type": "string" },
+        "imageData": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["defectCode", "imageData"]
+    }
+  }
+}

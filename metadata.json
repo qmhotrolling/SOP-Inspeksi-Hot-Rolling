@@ -1,0 +1,8 @@
+{
+  "name": "SOP Cacat Kualitas RSS V1.0",
+  "description": "Aplikasi saku SOP interaktif bagi operator pengerolan baja panas (Hot Rolling Mill) untuk mendiagnosis, melacak, dan memahami penanganan cacat kualitas RSS secara instan dan cerdas dengan dukungan Asisten AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
